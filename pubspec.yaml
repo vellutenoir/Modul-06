@@ -1,0 +1,16 @@
+name: nusantara_cerdas_nav_707012400012
+description: Purwarupa aplikasi layanan warga Smart City — lanjutan Modul II dengan manajemen state Cubit (Modul VI).
+publish_to: 'none'
+version: 1.1.0+2
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+flutter:
+  uses-material-design: true
